@@ -19,7 +19,7 @@
 <a href="YOUR_LINKEDIN_URL](https://www.linkedin.com/in/kliuvert-egbe">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:kliuvertegbe">
+<a href="mailto:kliuvertegbe@gmail.com">
 <img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
