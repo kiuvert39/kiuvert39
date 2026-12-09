@@ -33,35 +33,25 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Kliuvert Egbe**, a Software Engineer with a background in Computer Science and approximately three years of experience working across software development, backend engineering, and infrastructure operations.
+Hello! I'm **Kliuvert Egbe**, a Software Engineer with a Computer Science background and approximately three years of experience across backend development, full-stack engineering, and cloud infrastructure.
 
-My journey in technology has been driven by a genuine interest in understanding how software systems work, how they communicate, and how to make them reliable, scalable, and maintainable.
+I enjoy designing and building software systems, developing backend services, integrating APIs, working with databases, and solving engineering problems that affect application reliability and performance.
 
-I enjoy working beyond just writing application code. From designing backend services and managing databases to provisioning cloud infrastructure, configuring servers, and automating deployment pipelines, I appreciate the engineering processes that bring software products to life.
-
-Currently, my professional work is particularly focused on **DevOps and Cloud Infrastructure**, alongside my continued development in backend engineering.
+My experience spans different stages of the software development lifecycle, from building application features and backend services to deploying, monitoring, and maintaining applications in production.
 
 ### What I Do
 
-- ⚙️ **Backend Engineering:** Building APIs, backend services, and application infrastructure using Node.js, TypeScript, and Python.
-- ☁️ **Cloud Engineering:** Working with AWS services, virtual private servers, cloud resources, and infrastructure management.
-- 🔄 **DevOps Engineering:** Automating deployment workflows, managing CI/CD pipelines, and working with containerized applications.
-- 🗄️ **Database Engineering:** Working with relational databases, database design, and data management.
-- 🧩 **Problem Solving:** Breaking down complex technical problems into practical and maintainable solutions.
+- ⚙️ **Backend Engineering:** Building REST APIs, backend services, and application logic using Node.js, TypeScript, and Python.
+- 💻 **Full-Stack Development:** Developing web applications and user interfaces using React and Next.js.
+- 🗄️ **Database Engineering:** Working with PostgreSQL, MongoDB, MySQL, and Redis.
+- ☁️ **Cloud & DevOps:** Managing cloud infrastructure, containerized applications, CI/CD pipelines, and deployment automation.
+- 🧩 **System Engineering:** Exploring asynchronous processing, event-driven architecture, and reliable application design.
 
 ### Beyond Engineering
 
-I'm particularly interested in how technology can address real-world challenges in developing economies.
+I'm interested in building technology products that solve practical problems, particularly in healthcare, business operations, and emerging markets.
 
-Having worked around healthcare technology, I've developed a strong interest in digital health infrastructure and the role of reliable software systems in improving service delivery.
-
-I'm also interested in entrepreneurship, artificial intelligence, applied computing, and building technology products that create practical value.
-
----
-
-<!-- ====================================================== -->
-<!--                   TECHNOLOGY STACK                     -->
-<!-- ====================================================== -->
+I also enjoy exploring artificial intelligence, cloud technologies, entrepreneurship, and distributed systems.
 
 ## 🧰 Technologies & Tools
 
